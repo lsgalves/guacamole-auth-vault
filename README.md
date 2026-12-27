@@ -211,7 +211,7 @@ mvn clean package
 The shaded, ready-to-deploy jar is written to:
 
 ```
-target/guacamole-auth-vault-ssh-otp-1.1.0.jar
+target/guacamole-auth-vault-ssh-otp-1.1.1.jar
 ```
 
 > The jar targets **Java 8** to match the runtime of the official
@@ -235,7 +235,7 @@ configuration home, `GUACAMOLE_HOME` (commonly `/etc/guacamole`, or
 
    ```bash
    mkdir -p /etc/guacamole/extensions
-   cp target/guacamole-auth-vault-ssh-otp-1.1.0.jar /etc/guacamole/extensions/
+   cp target/guacamole-auth-vault-ssh-otp-1.1.1.jar /etc/guacamole/extensions/
    ```
 
 2. **Configure the extension** in `/etc/guacamole/guacamole.properties` (see the
@@ -281,7 +281,7 @@ services:
       - ./guac-home:/guac-home:ro     # contains extensions/<jar> + guacamole.properties
 ```
 
-Place the jar at `./guac-home/extensions/guacamole-auth-vault-ssh-otp-1.1.0.jar`
+Place the jar at `./guac-home/extensions/guacamole-auth-vault-ssh-otp-1.1.1.jar`
 and your settings at `./guac-home/guacamole.properties`.
 
 ## Vault setup performed by the bootstrap

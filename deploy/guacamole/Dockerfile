@@ -24,5 +24,5 @@ FROM guacamole/guacamole:1.5.5
 ENV GUACAMOLE_HOME=/opt/guacamole-home
 
 COPY deploy/guacamole/guacamole.properties /opt/guacamole-home/guacamole.properties
-COPY --from=build /build/target/guacamole-auth-vault-ssh-otp-1.1.0.jar \
+COPY --from=build /build/target/guacamole-auth-vault-ssh-otp-1.1.1.jar \
                   /opt/guacamole-home/extensions/guacamole-auth-vault-ssh-otp.jar
